@@ -1,0 +1,7 @@
+{
+  "name": "verify-manifest-on-spec-complete",
+  "description": "When a spec task list is marked complete, verify the app's manifest recomputes: re-run the app in --fixture mode and compare sha256.",
+  "when": { "type": "taskListCompleted", "patterns": [".kiro/specs/**/tasks.md"] },
+  "then": [{ "type": "runCommand", "command": "npm test", "workingDirectory": "apps/ledgerline" },
+           { "type": "runCommand", "command": "npm test", "workingDirectory": "apps/watchtower" }]
+}

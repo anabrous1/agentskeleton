@@ -1,0 +1,9 @@
+{
+  "name": "watchtower",
+  "version": "0.2.0",
+  "description": "Scheduled data watcher: polls public sources, detects change, and writes a living status report.",
+  "type": "module",
+  "bin": { "watchtower": "src/index.mjs" },
+  "scripts": { "start": "node src/index.mjs", "test": "node --test test/*.test.mjs" },
+  "license": "MIT"
+}

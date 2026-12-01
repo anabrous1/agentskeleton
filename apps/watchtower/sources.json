@@ -1,0 +1,1 @@
+{"sources":[{"name":"kiro-home","url":"https://kiro.dev/"},{"name":"gbif-panthera","url":"https://api.gbif.org/v1/species/search?limit=5&q=Panthera"},{"name":"hn-maxitem","url":"https://hacker-news.firebaseio.com/v0/maxitem.json"}]}

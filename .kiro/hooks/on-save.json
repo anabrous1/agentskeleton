@@ -1,0 +1,6 @@
+{
+  "name": "run-tests-on-save",
+  "description": "After any source file under apps/ is saved, re-run that app's test suite so a broken change is caught in the same session.",
+  "when": { "type": "fileSaved", "patterns": ["apps/**/src/*.mjs", "apps/**/test/*.mjs"] },
+  "then": [{ "type": "runCommand", "command": "npm test", "workingDirectory": "${fileDirname}/.." }]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "ledgerline",
+  "version": "0.2.0",
+  "description": "Research dataset builder: timed pulls from public APIs into exact-row CSVs with a sha256 manifest and citation report.",
+  "type": "module",
+  "bin": { "ledgerline": "src/index.mjs" },
+  "scripts": { "start": "node src/index.mjs", "test": "node --test test/*.test.mjs" },
+  "license": "MIT"
+}
