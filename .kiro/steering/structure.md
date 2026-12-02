@@ -11,7 +11,7 @@ agentskeleton/
   apps/<name>/           # one folder per app (Skeleton Crew requirement)
     package.json         # name, scripts (start/test), zero deps
     src/index.mjs        # the whole app (small by design)
-    test/                # property checks
+    test/                # invariant checks
     README.md            # what it does, how to run it
     out/  state/         # generated, git-ignored
   README.md  LICENSE     # repo root
