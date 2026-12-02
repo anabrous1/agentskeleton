@@ -15,5 +15,5 @@ Every app built on this skeleton must satisfy three product rules:
    as "changed"; silence is never mistaken for a healthy run.
 
 Audience: researchers, data teams and agent builders who need auditable
-machine-readable evidence from public APIs — the same need the Synmerco and
-NEAR research fleets this skeleton mirrors.
+machine-readable evidence from public APIs — the same need the production
+research fleets this skeleton was distilled from.

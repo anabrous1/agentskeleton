@@ -7,7 +7,7 @@
 - **Output contract:** every run writes (a) a machine file (CSV/JSON),
   (b) a `manifest.json` with source URL, `retrievedAt` and `sha256` of the
   raw payload, (c) a short human `report.md`.
-- **Tests:** `npm test` runs the property checks in `test/` — determinism
+- **Tests:** `npm test` runs the invariant checks in `test/` — determinism
   (same input → identical bytes), CSV exactness (row count = payload count),
   manifest integrity (sha256 recomputes).
 - **Style:** small modules, explicit arguments, `--help` on every CLI,

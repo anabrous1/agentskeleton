@@ -1,8 +1,9 @@
 # AgentSkeleton
 
 A lean, spec-driven AI-agent skeleton built with [Kiro](https://kiro.dev) —
-steering docs, specs, agent hooks, MCP wiring and property-based tests —
-proven by **two different apps built from the same foundation**.
+steering docs, specs, agent hooks, MCP wiring and invariant tests
+(determinism, row exactness, manifest integrity) — proven by **two
+different apps built from the same foundation**.
 
 - **apps/ledgerline** — research dataset builder: timed pulls from public APIs
   into exact-row CSVs with a sha256 manifest and a citation report.
@@ -32,7 +33,9 @@ work offline with `--fixture` for deterministic runs.
   workflow) for the skeleton and for each app.
 - `/.kiro/hooks/` — agent hooks, e.g. re-running the test suite after a save.
 - `/.kiro/agents/` — a custom research agent definition.
-- `/.kiro/settings/mcp.json` — MCP server wiring used by the apps.
+- `/.kiro/settings/mcp.json` — MCP server wiring that travels with the
+  skeleton, so every workspace started from it inherits the same tool
+  configuration.
 
 ## License
 

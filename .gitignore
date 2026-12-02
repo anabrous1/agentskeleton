@@ -3,3 +3,4 @@ out/
 state/
 *.log
 .DS_Store
+G1-STATE.md
