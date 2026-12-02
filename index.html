@@ -2,23 +2,61 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Ledgerline dataset (merged)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AgentSkeleton — build the bones once</title>
 <style>
-  body{font-family:system-ui,sans-serif;max-width:860px;margin:2rem auto;padding:0 1rem;color:#222}
-  table{border-collapse:collapse;width:100%}
-  td,th{padding:.5rem .75rem;border-bottom:1px solid #e0e0e0;text-align:left;vertical-align:top}
-  .mono{font-family:monospace;word-break:break-all;font-size:.8rem}
+  body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;background:#0d1117;color:#e6edf3}
+  main{max-width:820px;margin:0 auto;padding:48px 20px 64px}
+  h1{font-size:2.2rem;margin:0 0 8px} h2{margin-top:36px}
+  p,li{line-height:1.55;color:#c9d1d9}
+  .tag{color:#7ee787;font-weight:600;letter-spacing:.04em;text-transform:uppercase;font-size:.8rem}
+  .cards{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+  .card{background:#161b22;border:1px solid #30363d;border-radius:10px;padding:18px}
+  .card h3{margin:0 0 6px} a{color:#58a6ff}
+  code{background:#161b22;padding:2px 5px;border-radius:4px}
+  footer{margin-top:48px;color:#8b949e;font-size:.9rem}
+  @media(max-width:640px){.cards{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-<h1>Ledgerline dataset (merged)</h1>
-<p>Retrieved: 2026-12-01T15:06:37.137Z · Total rows: 20</p>
-<table>
-<tr><th>Source</th><th>URL</th><th>Rows</th><th>sha256 of raw payload</th></tr>
-<tr><td>gbif-panthera</td><td>https://api.gbif.org/v1/species/search?limit=10&amp;q=Panthera</td><td>10</td><td class="mono">c851e915b393f58b1d3454aadb5bf8585557d692b897db494882c0c95fb57385</td></tr>
-<tr><td>gbif-quercus</td><td>https://api.gbif.org/v1/species/search?limit=10&amp;q=Quercus</td><td>10</td><td class="mono">dd7ad5a59d7553db3a0ec31168bef9c97a16b12f6ee23939475a6891f458a0a5</td></tr>
-</table>
-<p>Files: <a href="data.csv">data.csv</a> · <a href="manifest.json">manifest.json</a> · <a href="report.md">report.md</a></p>
+<main>
+  <p class="tag">Kiroween 2026 · Skeleton Crew</p>
+  <h1>AgentSkeleton</h1>
+  <p>A lean, spec-driven skeleton for AI data agents — one shared
+  foundation (steering documents, living specs, agent hooks, a custom
+  agent and MCP wiring, all versioned in a <code>/.kiro</code> folder)
+  proven by two completely different working applications. Both apps are
+  plain Node.js with zero runtime dependencies, and every number they
+  produce cites its source, its retrieval time and a SHA-256 hash.</p>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Ledgerline — dataset builder</h3>
+      <p>Merges public APIs into one exact-row CSV sealed with a SHA-256
+      manifest, so any dataset can be re-verified byte for byte.</p>
+      <p><a href="ledgerline/">Open the live merged dataset</a> ·
+      <a href="ledgerline/data.csv">data.csv</a> ·
+      <a href="ledgerline/manifest.json">manifest.json</a></p>
+    </div>
+    <div class="card">
+      <h3>Watchtower — data guardian</h3>
+      <p>Fingerprints public sources on every run, records UNCHANGED as a
+      result, and fires a machine-readable alert the moment something
+      changes.</p>
+      <p><a href="watchtower/status.html">Open the live status page</a></p>
+    </div>
+  </div>
+
+  <h2>Verify it yourself</h2>
+  <p>Re-fetch a source URL from the manifest and recompute its SHA-256 —
+  it matches the recorded hash. Then browse the
+  <a href="https://github.com/anabrous1/agentskeleton">public repository</a>:
+  the <code>/.kiro</code> folder at its root holds the specs, steering,
+  hooks and agent definitions both apps were built from, and the
+  <a href="https://www.youtube.com/watch?v=psMZvS59CLA">demo video</a>
+  shows both apps running end to end.</p>
+
+  <footer>AgentSkeleton · MIT License · Built with Kiro for Kiroween 2026 (Skeleton Crew)</footer>
+</main>
 </body>
 </html>
